@@ -1,22 +1,73 @@
-# TraceWeave – Product Research
+# TraceWeave
+### From Source Code to Software Architecture — Automatically.
 
-## Research Activity 01: Competitor Analysis
+TraceWeave is an intelligent code-to-architecture visualization platform designed to transform source code into meaningful, interactive software architecture diagrams.
 
-**Objective:** Study existing code visualization and static analysis tools to identify opportunities for TraceWeave.
+Instead of manually tracing program execution and identifying component relationships, developers can use TraceWeave to understand how their software is structured through automated analysis and visualization.
 
-### Tools studied
-1. Doxygen
-2. CodeSee
-3. Understand by SciTools
+## 🎯 Project Objectives
 
-### Key observations
-- Automated code documentation and architecture visualization already exist.
-- Existing tools provide dependency graphs and code relationship exploration.
-- Some platforms support architecture comparison and multiple programming languages.
-- There is an opportunity to develop an approachable, integrated experience combining code exploration, structural insights and architecture evolution.
+- Automatically analyze source code.
+- Identify classes, methods, functions and dependencies.
+- Generate software architecture diagrams.
+- Visualize relationships between software components.
+- Provide interactive architecture exploration.
+- Support multiple programming languages.
 
-### Initial Product Direction
-TraceWeave will aim to provide a unified platform for analysing source code, exploring software architecture, identifying structural issues and understanding changes across project versions.
+## 🚀 Planned Features
 
-### Next activity
-Identify target users and validate their problems and requirements.
+- Java source code analysis.
+- Python source code analysis.
+- Automated class and component identification.
+- Dependency and relationship detection.
+- Architecture diagram generation.
+- Interactive visualization.
+- Code structure exploration.
+- Exportable architecture diagrams.
+
+## 🛠️ Technology Stack
+
+| Component | Technology |
+|---|---|
+| Initial language support | Java |
+| Future language support | Python |
+| Frontend | To be finalized |
+| Backend | To be finalized |
+| Visualization | To be finalized |
+| Version Control | Git & GitHub |
+
+## 🏗️ Development Roadmap
+
+| Phase | Milestone | Status |
+|---|---|---|
+| 01 | Research & Requirements | 🔄 In Progress |
+| 02 | System Design & Architecture | ⏳ Planned |
+| 03 | Java Code Analysis Engine | ⏳ Planned |
+| 04 | Architecture Generation | ⏳ Planned |
+| 05 | Interactive Visualization | ⏳ Planned |
+| 06 | Python Support | ⏳ Planned |
+| 07 | Testing & Optimization | ⏳ Planned |
+| 08 | Final Product Release | ⏳ Planned |
+
+## 📂 Repository Structure
+
+```text
+TraceWeave/
+├── docs/
+├── src/
+│   ├── java/
+│   └── python/
+├── tests/
+├── assets/
+└── README.md
+```
+
+## 🌟 Vision
+
+Our vision is to make software architecture easier to understand by bridging the gap between source code and system design.
+
+**TraceWeave — Understand the structure behind every line of code.**
+
+---
+
+*An ongoing academic product development project.*
